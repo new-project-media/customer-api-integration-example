@@ -15,6 +15,6 @@
   },
   "private": true,
   "overrides": {
-    "follow-redirects": ">=1.16.1 <2"
+    "follow-redirects": ">=1.16.3 <2"
   }
 }
